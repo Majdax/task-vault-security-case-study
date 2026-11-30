@@ -1,0 +1,35 @@
+# Secrets and local configuration
+.env
+.env.*
+config.local.php
+*.local.php
+
+# Database dumps and seed files (may contain credentials or hashes)
+*_backup.sql
+*dump*.sql
+task_vault_reset.sql
+
+# Logs
+*.log
+error_log
+
+# Dependencies and build output
+/vendor/
+/node_modules/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+
+# Local server data
+/xampp/
+/wamp/
