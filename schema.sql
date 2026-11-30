@@ -1,5 +1,3 @@
--- Task Vault - database schema (structure only, no data)
--- Usage: mysql -u root -p < database/schema.sql
 
 CREATE DATABASE IF NOT EXISTS `task_vault_db`
   CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
